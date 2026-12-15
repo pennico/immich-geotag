@@ -28,6 +28,10 @@ ruff check .                                  # lint (config in pyproject.toml)
 CI runs ruff and the test suite on Python 3.9 (the supported floor) and
 3.12; it must be green before a PR can merge.
 
+The GitHub Actions in `.github/workflows` are pinned by commit SHA, with the
+version in a comment; Dependabot proposes the bumps once a month
+(`.github/dependabot.yml`). Pin new actions the same way.
+
 ## Pull requests
 
 1. Fork, create a branch, make your change with a minimal diff.
