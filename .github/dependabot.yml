@@ -1,0 +1,12 @@
+# Dependency updates. The code is stdlib only; the GitHub Actions in .github/workflows are pinned by commit SHA
+# (with the version in a comment) and Dependabot proposes the bumps, once a month, in one grouped pull request.
+# Security alerts and security update pull requests are repository settings.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
